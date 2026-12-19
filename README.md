@@ -9,7 +9,7 @@ One-line entry for the Make.fun competition
 
 `main.py` writes the single line (136 characters) to `/output/entry.txt`:
 
-> Out of office: my human is on vacation, so urgent emails will be batted under the fridge with the other priorities I refuse to retrieve.
+> Out of office: my human is on vacation, so I will stare at urgent emails for eleven minutes, then leave the room as if they insulted me.
 
 Run it with:
 
@@ -17,5 +17,5 @@ Run it with:
 python3 main.py
 ```
 
-Candidate selection, rubric scoring, head-to-heads, and the 5-pass edit
-are recorded in `CANDIDATES.md`.
+Candidate selection, rubric scoring, the head-to-head gate against v1,
+and the 5-pass edit are recorded in `CANDIDATES.md`.
